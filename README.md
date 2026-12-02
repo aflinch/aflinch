@@ -1,6 +1,6 @@
 Alex Flinchum
 
-Software Engineer II | Java • Spring Boot • React • GraphQL • JavaScript • GO • C# • PostgreSQL • Python
+Software Engineer | Java • Spring Boot • React • GraphQL • JavaScript • GO • C# • PostgreSQL • Python
 
 Building scalable backend systems, automation frameworks,
 and developer-focused applications.
