@@ -13,7 +13,7 @@ Over the last six years, I've worked at General Motors building enterprise appli
 
 I enjoy solving backend problems, building clean APIs, improving developer workflows, and creating side projects that help me learn new technologies.
 
-- Former Software Engineer II at General Motors
+- Former Software Engineer at General Motors
 - M.S. in Software Development — Boston University
 - B.S. in Informatics — Indiana University
 - Hobby game developer
